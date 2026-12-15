@@ -22,5 +22,5 @@ A personal finance web app (installable PWA) built for educational and personal 
 - **iPhone / iPad (Safari):** Open the hosted link in Safari, tap **Share**, and select **Add to Home Screen**.
 
 ## Notes
-- Data is saved in your browser's local storage on each device. Use **Accounts → Backup / restore** to export a backup or transfer data between devices.
-- Whenever you update the app files on GitHub, change `'money-manager-v4'` in `sw.js` to a new version (e.g., `'money-manager-v5'`) so installed PWAs refresh automatically.
+- Data is saved in your browser's local storage on each device. Use **Accounts → Backup / restore** to download a separate `.json` backup file or restore from a saved backup file on any device.
+- Whenever you update the app files on GitHub, change `'money-manager-v5'` in `sw.js` to a new version (e.g., `'money-manager-v5'`) so installed PWAs refresh automatically.

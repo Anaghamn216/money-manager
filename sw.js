@@ -1,4 +1,4 @@
-const C = 'money-manager-v4';
+const C = 'money-manager-v5';
 const SHELL = [
   './',
   './index.html',
